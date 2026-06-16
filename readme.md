@@ -1,10 +1,11 @@
 # Kubuntu/Ubuntu App Recovery Toolkit
 
-This toolkit is designed to recover missing applications after a "fresh install" of Linux where you preserved your `/home` partition but wiped the system root (`/`).
 
-(idk why you would ever do that but here I am 😭)
+A Bash toolkit that rebuilds your installed applications on a fresh Linux install or a new machine — for the case where your /home partition (user data and configs) is intact but the installed applications are not.
 
-If your user data (documents, config files) is still there, but your applications (Discord, Firefox, Steam, etc.) are missing, these scripts will scan your home folder for "footprints" of old apps and reinstall them automatically.
+If your documents and config files are still in place but your apps (browsers, editors, dev tools, etc.) are missing, these scripts scan your home directory for the footprints of previously installed apps and reinstall them automatically.
+
+Built for Ubuntu / Kubuntu (apt + snap).
 
 ## 🚀 Quick Start
 
